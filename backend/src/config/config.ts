@@ -1,0 +1,9 @@
+
+
+export default () => ( {
+    mongoUri: '***',
+    defaultmongoUri: '***',
+} );
+
+
+

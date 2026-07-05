@@ -1,0 +1,12 @@
+[project]
+name = "alarmsEnterprise Solar Monitoring Platformlive"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.129.0",
+    "pymongo>=4.16.0",
+    "uvicorn>=0.41.0",
+]
